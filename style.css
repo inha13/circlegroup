@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #0a0a1a;
+    color: #00ffff;
+    font-family: 'Orbitron', sans-serif;
+    overflow: hidden;
+}
+
+h1, h2 {
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+}
+
+button {
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    padding: 10px 20px;
+    margin: 10px;
+    font-family: 'Orbitron', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px #00ffff, inset 0 0 5px #00ffff;
+}
+
+button:hover {
+    background-color: #00ffff;
+    color: #0a0a1a;
+    box-shadow: 0 0 20px #00ffff, inset 0 0 10px #00ffff;
+}
+
+#main-menu, #game-over-screen {
+    text-align: center;
+}
+
+#game-container {
+    position: relative;
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+#score-display, #highscore-display {
+    position: absolute;
+    top: 10px;
+    font-size: 1.2em;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+#score-display {
+    left: 20px;
+}
+
+#highscore-display {
+    right: 20px;
+}
+
+#game-over-screen {
+    background-color: rgba(10, 10, 26, 0.85);
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+/* 모달 스타일 */
+.modal {
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #0a0a1a;
+    padding: 20px 40px;
+    border: 2px solid #00ffff;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #fff;
+}
+
+.hidden {
+    display: none;
+}

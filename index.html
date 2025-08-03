@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolling Jump</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-menu">
+        <h1>ROLLING JUMP</h1>
+        <button id="playBtn">PLAY</button>
+        <button id="creatorBtn">CREATOR</button>
+        <button id="skinBtn">SKIN</button>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        <div id="score-display">SCORE: <span id="score">0</span></div>
+        <div id="highscore-display">HI-SCORE: <span id="highscore">0</span></div>
+    </div>
+
+    <div id="game-over-screen" class="hidden">
+        <h2>GAME OVER</h2>
+        <p>Your Score: <span id="final-score">0</span></p>
+        <button id="restartBtn">RESTART</button>
+    </div>
+
+    <div id="creatorModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <p id="creator-text"></p>
+        </div>
+    </div>
+
+    <div id="skinModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <p>아직 제작된 스킨이 없습니다.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
